@@ -1,6 +1,6 @@
 // CREDENCIALES
-const SUPABASE_URL = 'https://dusuulvonleasrpbjhed.supabase.co';
-const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR1c3V1bHZvbmxlYXNycGJqaGVkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjUzMTc4NzUsImV4cCI6MjA4MDg5Mzg3NX0.bSV9-9gqXZCtWrxGjYo_7QWxjJxtn_h312yjuEPIgn8';
+const SUPABASE_URL = 'https://tellkchepmyzqddrasmg.supabase.co';
+const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRlbGxrY2hlcG15enFkZHJhc21nIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjUzMTUyMDYsImV4cCI6MjA4MDg5MTIwNn0.kIn9pT-5Wk_-6JpmmY7wufC3mkzSYbwgG450UiZzfLU';
 
 const { createClient } = supabase;
 const _supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
